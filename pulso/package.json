@@ -1,0 +1,59 @@
+{
+  "name": "pulso-entrenamientos-pfy2202",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview --port 4173 --strictPort",
+    "lint": "eslint .",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage",
+    "cy:open": "cypress open",
+    "cy:run": "cypress run",
+    "test:e2e": "npm run build && start-server-and-test preview http://localhost:4173 cy:run",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
+  },
+  "msw": {
+    "workerDirectory": [
+      "public"
+    ]
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.30.6"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.29.19",
+    "@babel/preset-env": "^7.29.17",
+    "@babel/preset-react": "^7.29.17",
+    "@eslint/js": "^9.39.5",
+    "@tailwindcss/vite": "^4.3.5",
+    "@testing-library/dom": "^10.4.2",
+    "@testing-library/jest-dom": "^6.9.1",
+    "@testing-library/react": "^16.3.3",
+    "@testing-library/user-event": "^14.6.15",
+    "@vitejs/plugin-react": "^4.7.0",
+    "babel-jest": "^29.7.0",
+    "cypress": "^16.5.1",
+    "eslint": "^9.39.5",
+    "eslint-plugin-jest": "^28.14.0",
+    "eslint-plugin-react-hooks": "^5.2.0",
+    "eslint-plugin-react-refresh": "^0.5.8",
+    "gh-pages": "^6.3.0",
+    "globals": "^17.15.0",
+    "graphql": "^16.15.0",
+    "identity-obj-proxy": "^3.0.0",
+    "jest": "^29.7.0",
+    "jest-environment-jsdom": "^29.7.0",
+    "jest-fixed-jsdom": "^0.0.11",
+    "msw": "^2.15.0",
+    "start-server-and-test": "^3.0.13",
+    "tailwindcss": "^4.3.5",
+    "vite": "^5.4.21"
+  }
+}
